@@ -1,0 +1,19 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui; line-height: 1.6; }
+header { background: #2563eb; color: white; padding: 1rem; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+ul { display: flex; list-style: none; gap: 2rem; }
+button { 
+    background: #059669; 
+    color: white; 
+    padding: 12px 24px; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer;
+}
+#home { 
+    text-align: center; 
+    padding: 4rem 2rem; 
+    max-width: 800px; 
+    margin: 0 auto;
+}
